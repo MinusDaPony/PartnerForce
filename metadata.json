@@ -1,0 +1,19 @@
+{
+	"id": "PartnerForce",
+	"name": "Partner Force",
+	"display_name": "Partner Force",
+	"author": ["Minus", "Inkyst", "Baimao"],
+	"description": "Adds a partner for every single joker (eventually)",
+	"prefix": "partforce",
+	"main_file": "PartnerForce.lua",
+	"priority": 0,
+	"badge_colour": "4225a2",
+	"badge_text_colour": "FFFFFF",
+	"version": "0.1.0",
+	"icon_path": "icon.png",
+	"icon_width": 34,
+	"dependencies": [
+		"Steamodded (>=1.0.0~BETA-0827a)", 
+		"partner"
+	],
+}
