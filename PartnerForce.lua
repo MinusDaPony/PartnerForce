@@ -547,16 +547,18 @@ Partner_API.Partner{
         card.config.center.pos = {x = 6, y = 2}
         card:set_sprites(card.config.center)
     end
-    card.ability.extra.fusions = 0
-    for _, owned in ipairs(G.jokers.cards) do
-        if (owned.config.center.config.rarity == 5
-        or owned.config.center.rarity == "fuse_fusion"
-        or owned.config.center.rarity == "fuseforce_leg_fusion"
-        or owned.config.center.rarity == "tsun_leg_fusion"
-        or owned.config.center.rarity == "tsun_gold_legendary"
-        or owned.config.center.rarity == "fuseforce_gold_fusion"
-        or owned.config.center.rarity == "tsun_gold_fusion") then
-            card.ability.extra.fusions = card.ability.extra.fusions + 1
+    if G.jokers.cards then
+        card.ability.extra.fusions = 0
+        for _, owned in ipairs(G.jokers.cards) do
+            if (owned.config.center.config.rarity == 5
+            or owned.config.center.rarity == "fuse_fusion"
+            or owned.config.center.rarity == "fuseforce_leg_fusion"
+            or owned.config.center.rarity == "tsun_leg_fusion"
+            or owned.config.center.rarity == "tsun_gold_legendary"
+            or owned.config.center.rarity == "fuseforce_gold_fusion"
+            or owned.config.center.rarity == "tsun_gold_fusion") then
+                card.ability.extra.fusions = card.ability.extra.fusions + 1
+            end
         end
     end
         return {
